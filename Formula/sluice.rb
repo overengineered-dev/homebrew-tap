@@ -1,28 +1,28 @@
 class Sluice < Formula
   desc "CLI that parses Maven Central index chunks into JSON Lines"
   homepage "https://github.com/overengineered-dev/sluice"
-  version "0.1.4"
+  version "0.1.5"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.4/sluice-0.1.4-darwin-arm64.tar.gz"
-      sha256 "a3d5d1046af48b0300515af0dee75c3a81c34a0d32d090ea9a9288f7b40f5130"
+      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.5/sluice-0.1.5-darwin-arm64.tar.gz"
+      sha256 "67c3c85df1add82697fb8300bf38eae4250d204fe002fe845974364c7ae083db"
     end
     on_intel do
-      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.4/sluice-0.1.4-darwin-amd64.tar.gz"
-      sha256 "d3b83bca57a36ec19570c356be2d40f78a6bc3eb8fa64c62c397b0c9a148cb01"
+      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.5/sluice-0.1.5-darwin-amd64.tar.gz"
+      sha256 "6b6b7066b3d038bcdb94050f5ae46938e203c4fd3486fe4cdad1170f2ce5ea55"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.4/sluice-0.1.4-linux-amd64.tar.gz"
-      sha256 "392b0c7635ceefff06b63283f5a4cf849de09fc3db0961953151ce7e1624e78c"
+      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.5/sluice-0.1.5-linux-amd64.tar.gz"
+      sha256 "8dab9d9ef1fdb4ea80c17db8ae22b52f8ff6ac8062aa9f4318d110eb9c8dac5f"
     end
     on_arm do
-      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.4/sluice-0.1.4-linux-arm64.tar.gz"
-      sha256 "947ad261dc6347ccd590d631eb05a2d9051272f8722955ba1dfbb48911f2d6ea"
+      url "https://github.com/overengineered-dev/sluice/releases/download/sluice-cli-v0.1.5/sluice-0.1.5-linux-arm64.tar.gz"
+      sha256 "658518880886fa1b60426c10b43249319cdf900dffe4d8b522e484884f9a3a13"
     end
   end
 
